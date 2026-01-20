@@ -1,0 +1,55 @@
+body {
+    font-family: Arial,  sans-serif; /* Familia de fuentes */
+    font-size: 11px; /* El tamaño de la fuente principal en el tag <p></p> */
+    background-color: #f0f0f0; /* El color del fondo de la página web */
+    color: #333333; /* El color del texto*/ 
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    opacity: 0%;
+    animation-name: aparecer;
+    animation-duration: 5s;
+    animation-fill-mode: both;
+}
+h1 {
+    color: #00a800; /* El color de la cabecera */
+    font-size: 24px; /* El tamaño de la fuente de la cabecera */
+    font-family: sans-serif; /* La familia tipográfica utilizada en la cabecera */
+}
+
+a{
+    transition: color 1s;
+}
+
+a:hover{
+    color: rgb(255, 0, 0);
+}
+
+div {
+    background-color: #00a800;
+    width: 200px;
+    height: 200px;
+    border-radius: 100%;
+    text-align: center;
+    font-size: 30px;
+    transition: width 1s, height 1s;
+}
+
+div:hover {
+    width: 300px;
+    height: 300px;
+}
+
+p::first-letter{
+    initial-letter: 2 2;
+    color: rgb(0, 0, 0);
+}
+
+@keyframes aparecer {
+    from {
+        opacity: 0%;
+    }
+    to {
+        opacity: 100%;
+    }
+}
